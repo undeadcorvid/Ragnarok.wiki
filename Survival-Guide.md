@@ -6,7 +6,7 @@ You can choose a class when you make a new character, and your character will be
 
 ## Perks, Experience, and Skills
 
-The entire perk and skills system has been overhauled to avoid incentivizing mindless grinding. You no longer gain any XP towards your level from raising skills and you no longer gain perks from simply leveling up your character. 
+The entire perk and skills system has been overhauled. You no longer gain any XP towards your level from raising skills and you no longer gain perks from simply levelling up your character. Both are retooled to encourage exploration and questing.
 
 Experience is earned by exploring the world, questing, killing, and clearing dungeons. You *must* sleep to level up. As you develop your skills, you will earn passive perks, so you will always gain *something* in a skill tree even if you don't dedicate your (now harder-to-acquire) perks to that tree.
 
