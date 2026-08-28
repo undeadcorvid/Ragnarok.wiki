@@ -1,3 +1,9 @@
+## Character Creation
+
+Character creation has been revamped in a way that still indulges Skyrim's 'develop how you want' mantra, whilst still allowing you to define a character from the outset. 
+
+You can choose a class when you make a new character, and your character will be supplied gear which matches that class. 
+
 ## Perks, Experience, and Skills
 
 The entire perk and skills system has been overhauled to avoid incentivizing mindless grinding. You no longer gain any XP towards your level from raising skills and you no longer gain perks from simply leveling up your character. 
